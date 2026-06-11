@@ -1,4 +1,4 @@
-# Digi Bank - Atelier 2 : Architecture Monolithique Initiale
+# Digi Bank - Atelier 2 : Architecture Monolithique Initiale (Application Legacy)
 
 ## Contexte et Objectifs
 
